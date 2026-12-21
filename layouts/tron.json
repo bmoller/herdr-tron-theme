@@ -1,0 +1,169 @@
+{
+  "id": "root",
+  "type": "column",
+  "resizable": false,
+  "title": "Tron",
+  "preview": "layouts/tron.svg",
+  "titlebar": "none",
+  "traffic_lights": [12, 12],
+  "theme": "tron",
+  "toast": "tron-toast",
+  "options": {
+    "cycle_size": {
+      "kind": "choice",
+      "label": "Lightcycle size",
+      "description": "Length of a lightcycle on the game grid.",
+      "default": "28",
+      "choices": [
+        { "value": "22", "label": "Small (22 px)" },
+        { "value": "28", "label": "Medium (28 px)" },
+        { "value": "34", "label": "Large (34 px)" }
+      ]
+    },
+    "terminal_text": {
+      "kind": "choice",
+      "label": "Terminal text",
+      "description": "Letters of the terminal text, with or without a glow around the letters. The glow is made for Herdr on Linux.",
+      "default": "caps_glow",
+      "choices": [
+        { "value": "caps", "label": "Capitals" },
+        { "value": "caps_glow", "label": "Capitals with glow" },
+        { "value": "mixed", "label": "Mixed case" },
+        { "value": "mixed_glow", "label": "Mixed case with glow" }
+      ],
+      "set": {
+        "caps": { "root": { "font": "Grid Matrix Solid" } },
+        "caps_glow": { "root": { "font": "Grid Matrix Solid Glow" } },
+        "mixed": { "root": { "font": "Grid Matrix Mixed Solid" } },
+        "mixed_glow": { "root": { "font": "Grid Matrix Mixed Solid Glow" } }
+      }
+    },
+    "terminal_glow": {
+      "kind": "choice",
+      "label": "Terminal glow",
+      "description": "Brightness of the glow behind the terminal text. The pictures have fine noise to hide brightness bands.",
+      "default": "medium",
+      "choices": [
+        { "value": "off", "label": "Off" },
+        { "value": "low", "label": "Low" },
+        { "value": "medium", "label": "Medium" },
+        { "value": "high", "label": "High" }
+      ],
+      "set": {
+        "off": { "main": { "content": { "pane": { "background": "chrome" } } } },
+        "low": { "main": { "content": { "pane": { "background": { "image": "mods/tron-pane/glow-low-1.png", "fit": "cover" } } } } },
+        "medium": { "main": { "content": { "pane": { "background": { "image": "mods/tron-pane/glow-medium-1.png", "fit": "cover" } } } } },
+        "high": { "main": { "content": { "pane": { "background": { "image": "mods/tron-pane/glow-high-1.png", "fit": "cover" } } } } }
+      }
+    }
+  },
+  "ui_font": "Geist Mono",
+  "background": "chrome",
+  "terminal_padding": [8, 12],
+  "font": "Grid Matrix Solid Glow",
+  "font_size": 20,
+  "terminal_line_height": 1.1,
+  "font_weight": 400,
+  "font_weight_bold": 900,
+  "terminal_opacity": 0.3,
+  "children": [
+    {
+      "id": "tabs",
+      "type": "block",
+      "size": { "px": 40 },
+      "window_drag": true,
+      "content": { "mod": "tron-tabs" }
+    },
+    {
+      "id": "body",
+      "type": "row",
+      "divider": { "width": 1, "color": "#00000000", "hover": "accent" },
+      "children": [
+        {
+          "id": "work",
+          "type": "column",
+          "resizable": false,
+          "children": [
+            {
+              "id": "work-body",
+              "type": "row",
+              "padding": [0, 8],
+              "gap": 8,
+              "children": [
+                {
+                  "id": "main",
+                  "type": "block",
+                  "background": "#1f77c4",
+                  "content": {
+                    "tab": "active",
+                    "pane": {
+                      "gap": 2,
+                      "background": { "image": "mods/tron-pane/glow-medium-1.png", "fit": "cover" },
+                      "veil": 0.15,
+                      "lone": true,
+                      "header": { "content": { "mod": "tron-pane" }, "height": 26 }
+                    }
+                  }
+                },
+                {
+                  "id": "panel",
+                  "type": "column",
+                  "hidden": true,
+                  "size": { "px": 368 },
+                  "min": 280,
+                  "max": 900,
+                  "children": [
+                    {
+                      "id": "panel-body",
+                      "type": "stack",
+                      "active": "files",
+                      "children": [
+                        { "id": "files", "type": "block", "content": { "mod": "files", "props": { "bare": true } } },
+                        { "id": "changes", "type": "block", "content": { "mod": "changes", "props": { "bare": true } } }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "work-bottom",
+              "type": "row",
+              "size": { "px": 8 },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "sidebar",
+          "type": "column",
+          "size": { "px": 260 },
+          "min": 192,
+          "max": 480,
+          "divider": { "width": 1, "color": "#00000000", "hover": "accent" },
+          "children": [
+            {
+              "id": "grid",
+              "type": "block",
+              "min": 140,
+              "content": { "mod": "tron-grid" }
+            },
+            {
+              "id": "spaces",
+              "type": "block",
+              "size": { "px": 190 },
+              "min": 80,
+              "content": { "mod": "tron-spaces" }
+            },
+            {
+              "id": "sidebar-top",
+              "type": "block",
+              "size": { "px": 143 },
+              "content": { "mod": "tron-spaces", "props": { "part": "head" } }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

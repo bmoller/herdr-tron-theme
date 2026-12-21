@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <!-- Preview of the Tron layout for Settings > Look. A schematic, not a screenshot:
+       tab bar, terminal, and the right column with the game grid, the spaces
+       list and the control panel. Colors are the layout's own. -->
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#101010"/>
+      <stop offset="1" stop-color="#020202"/>
+    </radialGradient>
+    <pattern id="grid" x="270.9" y="21.2" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M4 0V4M0 4H4" fill="none" stroke="#1f77c4" stroke-width="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="200" fill="#000000"/>
+
+  <!-- tab bar: window buttons, two tabs, the new-tab button -->
+  <circle cx="4.5" cy="6" r="1.2" fill="#ff5f57"/>
+  <circle cx="8" cy="6" r="1.2" fill="#febc2e"/>
+  <circle cx="11.5" cy="6" r="1.2" fill="#28c840"/>
+  <rect x="15.5" y="2.9" width="30" height="6.2" rx="1.5" fill="#0a3247" stroke="#18e0ff" stroke-width="0.8"/>
+  <rect x="17.6" y="4.5" width="1" height="3" rx="0.4" fill="#4fc3ff"/>
+  <rect x="20.2" y="5.5" width="15" height="1" fill="#e8f4ff"/>
+  <rect x="47.5" y="2.9" width="30" height="6.2" rx="1.5" fill="#000000" stroke="#1f77c4" stroke-width="0.8"/>
+  <rect x="49.6" y="4.5" width="1" height="3" rx="0.4" fill="#fdda53"/>
+  <rect x="52.2" y="5.5" width="13" height="1" fill="#86cbe0"/>
+  <rect x="72.6" y="5.2" width="1.6" height="1.6" fill="#fdda53"/>
+  <rect x="310.5" y="3.4" width="6" height="5.2" rx="1.3" fill="#000000" stroke="#1f77c4" stroke-width="0.8"/>
+  <path d="M313.5 4.9V7.1M312.4 6H314.6" stroke="#86cbe0" stroke-width="0.5"/>
+
+  <!-- terminal: no outlines (as the display on the film's desk), the pane header, dot-matrix text -->
+  <rect x="2.1" y="12.1" width="262.8" height="185.8" fill="url(#glow)"/>
+  <rect x="8" y="17.3" width="1" height="3" rx="0.4" fill="#4fc3ff"/>
+  <rect x="11" y="18.3" width="9" height="1" fill="#e8f4ff"/>
+  <rect x="23" y="18.3" width="16" height="1" fill="#5a9fbb"/>
+  <rect x="42" y="18.3" width="34" height="1" fill="#5a9fbb"/>
+  <rect x="246" y="18.3" width="12" height="1" fill="#18e0ff"/>
+  <g fill="none" stroke="#1f77c4" stroke-width="1.7" stroke-dasharray="1 0.7">
+    <path d="M12 30H150"/>
+    <path d="M12 35H214"/>
+    <path d="M12 40H96"/>
+    <path d="M12 50H188"/>
+    <path d="M12 55H236"/>
+    <path d="M12 60H171"/>
+    <path d="M18 70H122"/>
+    <path d="M18 75H140"/>
+    <path d="M18 80H88"/>
+    <path d="M12 90H204"/>
+    <path d="M12 95H226"/>
+    <path d="M12 100H64"/>
+    <path d="M12 110H178"/>
+    <path d="M12 115H132"/>
+    <path d="M18 125H110"/>
+    <path d="M18 130H156"/>
+    <path d="M12 140H218"/>
+    <path d="M12 145H146"/>
+    <path d="M12 150H194"/>
+  </g>
+  <g fill="none" stroke="#5f7f99" stroke-width="1.7" stroke-dasharray="1 0.7">
+    <path d="M12 160H72"/>
+  </g>
+  <circle cx="8.6" cy="30" r="0.9" fill="#e8f4ff"/>
+  <circle cx="8.6" cy="90" r="0.9" fill="#e8f4ff"/>
+  <circle cx="8.6" cy="140" r="0.9" fill="#e8f4ff"/>
+  <path d="M8 168.5H259M8 180.5H259" stroke="#7fa8e6" stroke-width="0.4"/>
+  <rect x="12" y="172.6" width="2" height="3.6" fill="#bfe2ff"/>
+  <g fill="none" stroke-width="1.7" stroke-dasharray="1 0.7">
+    <path d="M12 185H142" stroke="#fdda53"/>
+    <path d="M12 190H86" stroke="#f07a30"/>
+    <path d="M196 190H256" stroke="#5f7f99"/>
+  </g>
+
+  <!-- game grid: floor, lines, two cycles with light walls, the pit lane, name chips -->
+  <rect x="268.5" y="12.5" width="49" height="113" rx="3" fill="#000000" stroke="#1f77c4" stroke-width="0.8"/>
+  <rect x="270.5" y="14.5" width="45" height="109" rx="1.5" fill="#000000" stroke="#1f77c4" stroke-width="0.8"/>
+  <rect x="273.5" y="17.3" width="13" height="1" fill="#62b4f5"/>
+  <rect x="303" y="17.3" width="9.5" height="1" fill="#5a9fbb"/>
+  <path d="M270.9 21H315.1" stroke="#1f77c4" stroke-width="0.4"/>
+  <rect x="270.9" y="21.2" width="44.2" height="79" fill="#041c33"/>
+  <rect x="270.9" y="21.2" width="44.2" height="79" fill="url(#grid)"/>
+  <rect x="270.9" y="100.2" width="44.2" height="8" fill="#000000"/>
+  <path d="M270.9 100.2H315.1" stroke="#1f77c4" stroke-width="0.4"/>
+  <path d="M280.9 100.2V71.2H296.9V47.2" fill="none" stroke="#4fc3ff" stroke-width="1.2" stroke-opacity="0.85"/>
+  <rect x="295.6" y="43.4" width="2.6" height="7.6" rx="1.1" fill="#4fc3ff"/>
+  <rect x="296.1" y="44.6" width="1.6" height="2.2" rx="0.5" fill="#06141f"/>
+  <path d="M308.9 55.2V83.2H288.9" fill="none" stroke="#fdda53" stroke-width="1.2" stroke-opacity="0.85"/>
+  <rect x="285.1" y="81.9" width="7.6" height="2.6" rx="1.1" fill="#fdda53"/>
+  <rect x="286.3" y="82.4" width="2.2" height="1.6" rx="0.5" fill="#1f1905"/>
+  <rect x="275.6" y="101.2" width="2.6" height="6.4" rx="1.1" fill="#59f0a0" fill-opacity="0.45"/>
+  <path d="M270.9 108.4H315.1" stroke="#1f77c4" stroke-width="0.4"/>
+  <rect x="272.8" y="111.6" width="14.4" height="6" rx="1.4" fill="#0a3247" stroke="#18e0ff" stroke-width="0.7"/>
+  <rect x="274.6" y="113.8" width="1.6" height="1.6" fill="#4fc3ff"/>
+  <rect x="277.4" y="114.1" width="7.6" height="1" fill="#e8f4ff"/>
+  <rect x="290.2" y="113.8" width="1.6" height="1.6" fill="#fdda53"/>
+  <rect x="293" y="114.1" width="6" height="1" fill="#e8f4ff"/>
+  <rect x="302.6" y="113.8" width="1.6" height="1.6" fill="#59f0a0"/>
+  <rect x="305.4" y="114.1" width="6" height="1" fill="#5a9fbb"/>
+
+  <!-- spaces: title, the selected space, one more -->
+  <rect x="268.5" y="128.5" width="49" height="36" rx="3" fill="#000000" stroke="#1f77c4" stroke-width="0.8"/>
+  <rect x="270.5" y="130.5" width="45" height="32" rx="1.5" fill="#000000" stroke="#1f77c4" stroke-width="0.8"/>
+  <rect x="273.5" y="133.3" width="10" height="1" fill="#62b4f5"/>
+  <rect x="309.5" y="133.3" width="3" height="1" fill="#5a9fbb"/>
+  <path d="M270.9 137H315.1" stroke="#1f77c4" stroke-width="0.4"/>
+  <rect x="272.8" y="139.2" width="40.4" height="6.4" rx="1.4" fill="#0a3247" stroke="#18e0ff" stroke-width="0.7"/>
+  <rect x="274.8" y="141.9" width="3" height="1" fill="#18e0ff"/>
+  <rect x="279.8" y="141.9" width="13" height="1" fill="#e8f4ff"/>
+  <rect x="309.2" y="141.6" width="1.6" height="1.6" fill="#18e0ff"/>
+  <rect x="274.8" y="150.1" width="3" height="1" fill="#5a9fbb"/>
+  <rect x="279.8" y="150.1" width="17" height="1" fill="#86cbe0"/>
+
+  <!-- control panel: six tiles and the ENCOM badge. The card in Settings shows this
+       picture at about half a pixel for each unit, so the red tile and the badge
+       are larger than in the mod, and the badge is a solid bar: an outline of
+       this size does not show. -->
+  <rect x="268.5" y="167.5" width="49" height="30" rx="3" fill="#000000" stroke="#1f77c4" stroke-width="0.8"/>
+  <rect x="270.5" y="169.5" width="45" height="26" rx="1.5" fill="#000000" stroke="#1f77c4" stroke-width="0.8"/>
+  <rect x="273.3" y="172.6" width="6.5" height="11" rx="0.9" fill="#fdda53"/>
+  <rect x="281.4" y="176.6" width="7" height="7" rx="0.9" fill="#f07a30"/>
+  <rect x="289.5" y="176.6" width="7" height="7" rx="0.9" fill="#f07a30"/>
+  <rect x="297.7" y="176.6" width="7" height="7" rx="0.9" fill="#f07a30"/>
+  <rect x="305.9" y="176.6" width="7" height="7" rx="0.9" fill="#fdda53"/>
+  <rect x="273.3" y="185.6" width="6.5" height="6" rx="0.9" fill="#e82116"/>
+  <rect x="291.9" y="185.6" width="21" height="6" rx="1.4" fill="#03a1fd"/>
+</svg>
