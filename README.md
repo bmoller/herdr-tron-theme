@@ -1,5 +1,7 @@
 # Tron layout for Herdr
 
+![Screenshot of the Tron theme for the Herdr AI agent management application. The elements of the design, including a large central terminal, a "game grid", and a control panel, are shown. The overall effect is to recreate a prop from the film, and the look of a CRT display](preview.png)
+
 A layout for the Herdr app in the style of the 1982 film Tron. It specifically attempts to emulate the look of Dillinger's MCP terminal built into his desk. Research was based on the scene from 8:46 to 10:10 in the movie.
 
 - Terminal fonts come from common Signetics character generators of the 1970s. There is little to no documentation as to how Dillinger's desk was built, but it seems likely it either used something like an Apple II, or utilized the CM2140 directly in a derivative of [the TV Typewriter](https://en.wikipedia.org/wiki/TV_Typewriter); this is based on an in-depth analysis of the characters.
